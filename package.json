@@ -1,0 +1,17 @@
+{
+  "name": "beanhigh-cafe",
+  "version": "1.0.0",
+  "description": "BeanHigh Coffee Website",
+  "main": "index.html",
+  "scripts": {
+    "dev": "serve . -l 3000",
+    "start": "serve . -l 3000",
+    "serve": "serve ."
+  },
+  "keywords": ["coffee", "cafe", "ongole", "beanhigh"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "serve": "^14.2.4"
+  }
+}
